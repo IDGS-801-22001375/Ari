@@ -1,0 +1,337 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>8 Meses Contigo 🌙</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=DM+Sans:wght@300;400;500&display=swap"
+        rel="stylesheet" />
+    <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+
+    <!-- CURSOR -->
+    <div class="cursor" id="cursor"></div>
+    <div class="cursor-dot" id="cursorDot"></div>
+
+    <!-- PARTICLES -->
+    <canvas id="particles"></canvas>
+
+    <!-- PROGRESS BAR -->
+    <div class="scroll-progress" id="scrollProgress"></div>
+
+    <!-- ===== HERO ===== -->
+    <section class="hero" id="hero">
+        <div class="hero-bg">
+            <img src="img/foto8.jpg" alt="" class="hero-photo" id="heroPhoto" />
+            <div class="hero-overlay"></div>
+            <div class="hero-grain"></div>
+        </div>
+
+        <div class="hero-content">
+            <div class="hero-eyebrow animate-in" data-delay="0">
+                <span class="dot"></span>
+                septiembre · 2025 — mayo · 2026
+                <span class="dot"></span>
+            </div>
+
+            <h1 class="hero-title animate-in" data-delay="200">
+                <span class="line">Ocho meses</span>
+                <span class="line italic">contigo</span>
+            </h1>
+
+            <p class="hero-sub animate-in" data-delay="400">
+                Cada segundo a tu lado ha sido el lugar más bonito del mundo.
+            </p>
+
+            <div class="hero-scroll animate-in" data-delay="700">
+                <span>Desplázate para vivir esto</span>
+                <div class="scroll-line"></div>
+            </div>
+        </div>
+
+        <div class="hero-counter animate-in" data-delay="600">
+            <div class="counter-item">
+                <span class="counter-num" data-target="8">0</span>
+                <span class="counter-label">meses</span>
+            </div>
+            <div class="counter-divider"></div>
+            <div class="counter-item">
+                <span class="counter-num" data-target="245">0</span>
+                <span class="counter-label">días juntos</span>
+            </div>
+            <div class="counter-divider"></div>
+            <div class="counter-item">
+                <span class="counter-num" data-target="77">0</span>
+                <span class="counter-label">momentos</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== FRASES / CARTAS ===== -->
+    <section class="letters-section" id="letters">
+        <div class="section-label">
+            <span>cartas para ti</span>
+        </div>
+
+        <div class="letters-track" id="lettersTrack">
+
+            <article class="letter-card" data-color="azure">
+                <div class="letter-number">01</div>
+                <div class="letter-body">
+                    <h3>Lo que siento cuando estás cerca 🌙</h3>
+                    <p>Hay algo en la forma en que me miras que lo desarma todo. Cuando estás cerca, el mundo entero se
+                        vuelve más lento, más suave, más bonito. Siento que podría quedarme en ese momento para siempre
+                        y no necesitar nada más. Eres tú, siempre has sido tú, el lugar al que mi corazón quiere
+                        volver cada vez que se pierde. 💙</p>
+                </div>
+                <div class="letter-deco">✦</div>
+            </article>
+
+            <article class="letter-card" data-color="coral">
+                <div class="letter-number">02</div>
+                <div class="letter-body">
+                    <h3>Gracias por quedarte 🫂</h3>
+                    <p>En un mundo donde todo pasa tan rápido y la gente se va sin avisar, tú decidiste quedarte.
+                        Elegiste conocerme de verdad, ver más allá de lo que muestro, y abrazarme incluso cuando no
+                        soy fácil de querer. No sabes cuánto significa eso. Lo guardo tan adentro que a veces me
+                        duele de lo bonito que es. Gracias, de verdad. 🧡</p>
+                </div>
+                <div class="letter-deco">◈</div>
+            </article>
+
+            <article class="letter-card" data-color="gold">
+                <div class="letter-number">03</div>
+                <div class="letter-body">
+                    <h3>Eres mi lugar favorito 🏡✨</h3>
+                    <p>He llegado a entender que el hogar no es un lugar, es una persona. Y tú eres eso para mí.
+                        Cuando el día ha sido largo y el mundo pesa demasiado, pienso en ti y todo se vuelve más
+                        ligero. Eres mi refugio, mi calma, mi sitio seguro. El lugar al que quiero volver siempre,
+                        sin importar desde dónde venga. 💛</p>
+                </div>
+                <div class="letter-deco">❋</div>
+            </article>
+
+            <article class="letter-card" data-color="lilac">
+                <div class="letter-number">04</div>
+                <div class="letter-body">
+                    <h3>Las cosas pequeñas que lo son todo 🌸</h3>
+                    <p>Nadie me avisó que serían las cosas pequeñas las que más me importarían. Tu forma de reír
+                        cuando algo te sorprende. Cómo dices mi nombre. El tono de tu voz cuando estás cansada. Esos
+                        momentos que parecen nada son, en realidad, todo lo que más amo del mundo. Son los que me
+                        recuerdan cada día por qué te elegí a ti y porque te elegiría mil veces más. 💜</p>
+                </div>
+                <div class="letter-deco">✿</div>
+            </article>
+
+            <article class="letter-card" data-color="teal">
+                <div class="letter-number">05</div>
+                <div class="letter-body">
+                    <h3>Ocho meses que se sienten eternos 🌿</h3>
+                    <p>Dicen que el tiempo vuela cuando eres feliz. Contigo han pasado ocho meses que se sienten
+                        como toda una vida entera juntos, y al mismo tiempo como si apenas empezáramos algo enorme.
+                        Cada día contigo ha sido maravilloso y hermoso. Y lo que hemos construido, todo lo que somos, es
+                        lo más
+                        bonito que tengo. Lo más bonito que he tenido. 💚</p>
+                </div>
+                <div class="letter-deco">◉</div>
+            </article>
+
+            <article class="letter-card" data-color="rose">
+                <div class="letter-number">06</div>
+                <div class="letter-body">
+                    <h3>Te elegiría mil veces más 🌹</h3>
+                    <p>Si me dieran la oportunidad de volver al principio y elegir de nuevo, te elegiría sin dudarlo.
+                        Te elegiría en el primer mensaje, en la primera risa nerviosa, en el primer silencio que se
+                        sintió cómodo. Te elegiría incluso sabiendo los días difíciles, porque contigo al lado, hasta
+                        lo difícil se siente posible. Siempre tú. Solo tú. 🌺</p>
+                </div>
+                <div class="letter-deco">♡</div>
+            </article>
+
+            <article class="letter-card" data-color="azure">
+                <div class="letter-number">07</div>
+                <div class="letter-body">
+                    <h3>Lo que me enseñaste sin saberlo 💫</h3>
+                    <p>Sin proponértelo, me enseñaste a querer diferente. Me enseñaste que el amor no duele, que la
+                        paz también es una forma de querer, que quedarse no tiene que costar tanto. Contigo aprendí
+                        a amar y ser amado, y que ese algo bonito tenía tu nombre. Gracias por enseñarme que
+                        con solo existir me enamoras cada día. 🩵</p>
+                </div>
+                <div class="letter-deco">✦</div>
+            </article>
+
+            <article class="letter-card" data-color="coral">
+                <div class="letter-number">08</div>
+                <div class="letter-body">
+                    <h3>Lo que quiero para nosotros 🌅</h3>
+                    <p>Quiero seguir coleccionando recuerdos contigo. Quiero más risas tontas, más noches largas, más
+                        momentos que parezcan pequeños y luego resulten ser los más importantes. Quiero que cuando
+                        llegue el año, y el segundo, y los que siguen, pueda mirarte y decirte que sí, que valió
+                        todo. Porque ya sé que va a valer. Siempre contigo. ❤️🔥</p>
+                </div>
+                <div class="letter-deco">◈</div>
+            </article>
+
+        </div>
+
+        <div class="letters-nav">
+            <button class="nav-btn" id="prevLetter">←</button>
+            <div class="letters-dots" id="lettersDots"></div>
+            <button class="nav-btn" id="nextLetter">→</button>
+        </div>
+    </section>
+
+    <!-- ===== TIMELINE / MOMENTOS ===== -->
+    <section class="timeline-section" id="timeline">
+        <div class="section-label"><span>el camino</span></div>
+        <h2 class="section-title">Momentos que<br><em>no olvido</em></h2>
+
+        <div class="timeline">
+            <div class="tl-item" data-side="left">
+                <div class="tl-photo"><img src="img/foto3.jpg" alt="" /></div>
+                <div class="tl-content">
+                    <span class="tl-tag">El comienzo</span>
+                    <p>Cuando todo era nuevo y cada conversación era un descubrimiento. Guardé cada mensaje como si
+                        fueran cartas de papel.</p>
+                </div>
+                <div class="tl-dot"></div>
+            </div>
+            <div class="tl-item" data-side="right">
+                <div class="tl-photo"><img src="img/foto7.jpg" alt="" /></div>
+                <div class="tl-content">
+                    <span class="tl-tag">La primera vez que</span>
+                    <p>Todo cambió. Algo en mí supo que esto era diferente, que tú eras diferente. Que yo era distinto
+                        contigo.</p>
+                </div>
+                <div class="tl-dot"></div>
+            </div>
+            <div class="tl-item" data-side="left">
+                <div class="tl-photo"><img src="img/foto14.jpg" alt="" /></div>
+                <div class="tl-content">
+                    <span class="tl-tag">Los días cotidianos</span>
+                    <p>Aprendí que la rutina contigo no aburre. Que despertar sabiendo que te tengo es más que
+                        suficiente razón para estar bien.</p>
+                </div>
+                <div class="tl-dot"></div>
+            </div>
+            <div class="tl-item" data-side="right">
+                <div class="tl-photo"><img src="img/foto22.jpg" alt="" /></div>
+                <div class="tl-content">
+                    <span class="tl-tag">Hoy, ocho meses</span>
+                    <p>Aquí estamos. Con todo lo que hemos vivido encima y aún más por delante. Gracias por ser quien
+                        eres. Gracias por esto.</p>
+                </div>
+                <div class="tl-dot"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== GALERÍA ===== -->
+    <section class="gallery-section" id="gallery-sec">
+        <div class="section-label"><span>nosotros 📸</span></div>
+        <h2 class="section-title">Momentos que<br><em>quiero guardar</em></h2>
+
+        <div class="gallery-masonry" id="gallery"></div>
+
+        <div class="gallery-hint">pasa el cursor sobre cada foto</div>
+    </section>
+
+    <!-- ===== MÚSICA ===== -->
+    <section class="music-section" id="music">
+        <div class="music-bg-text">MÚSICA</div>
+        <div class="section-label"><span>nuestra playlist 🎵</span></div>
+        <h2 class="section-title">Canciones que me<br><em>recuerdan a ti</em></h2>
+
+        <div class="spotify-grid">
+            <iframe style="border-radius:16px" src="https://open.spotify.com/embed/track/37vn23qPFUAKwhYGPU0ndi"
+                width="100%" height="152" frameBorder="0"
+                allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture"
+                loading="lazy"></iframe>
+            <iframe style="border-radius:16px" src="https://open.spotify.com/embed/track/1OCre5vxYq2Vk1wfFsTWE1"
+                width="100%" height="152" frameBorder="0"
+                allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture"
+                loading="lazy"></iframe>
+            <iframe style="border-radius:16px" src="https://open.spotify.com/embed/track/16izvdwIKjq3t6Ufc1cjBj"
+                width="100%" height="152" frameBorder="0"
+                allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture"
+                loading="lazy"></iframe>
+            <iframe style="border-radius:16px" src="https://open.spotify.com/embed/track/28Ct4qwkQXY2W5yyNCLuVI"
+                width="100%" height="152" frameBorder="0"
+                allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture"
+                loading="lazy"></iframe>
+            <iframe style="border-radius:16px"
+                src="https://open.spotify.com/embed/track/2pWBSBT4GLSqt4mb0dkokU?si=ajCzQCWiSr-fOoE14gXzCA" width="100%"
+                height="152" frameBorder="0"
+                allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture"
+                loading="lazy"></iframe>
+            <iframe style="border-radius:16px" src="https://open.spotify.com/embed/track/3bP3RLXPFnGM4vtiXmmadq"
+                width="100%" height="152" frameBorder="0"
+                allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture"
+                loading="lazy"></iframe>
+        </div>
+    </section>
+
+    <!-- ===== FLIP CARDS ===== -->
+    <section class="flip-section" id="flips">
+        <div class="section-label"><span>para recordar</span></div>
+
+        <div class="flip-grid">
+            <div class="flip-card">
+                <div class="flip-inner">
+                    <div class="flip-front"><img src="img/foto5.jpg" alt="" /></div>
+                    <div class="flip-back azure-grad">
+                        <span class="flip-icon">✦</span>
+                        <p>"Gracias por existir en mi mundo y hacer que todo brille diferente."</p>
+                    </div>
+                </div>
+            </div>
+            <div class="flip-card">
+                <div class="flip-inner">
+                    <div class="flip-front"><img src="img/foto12.jpg" alt="" /></div>
+                    <div class="flip-back coral-grad">
+                        <span class="flip-icon">◈</span>
+                        <p>"Eres mi paz en medio del caos, mi calma en la tormenta."</p>
+                    </div>
+                </div>
+            </div>
+            <div class="flip-card">
+                <div class="flip-inner">
+                    <div class="flip-front"><img src="img/foto20.jpg" alt="" /></div>
+                    <div class="flip-back gold-grad">
+                        <span class="flip-icon">❋</span>
+                        <p>"Quiero más vidas contigo. Esta no es suficiente."</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== FINAL ===== -->
+    <section class="final-section" id="final">
+        <div class="final-orb orb1"></div>
+        <div class="final-orb orb2"></div>
+        <div class="final-orb orb3"></div>
+
+        <div class="final-content">
+            <div class="final-eyebrow reveal">ocho meses · y los que siguen</div>
+            <h2 class="final-title reveal">
+                <span>Todavía quiero</span><br>
+                <em>seguir siendo tuyo</em>
+            </h2>
+            <p class="final-text reveal">
+                Y el día que llegue el noveno mes, el décimo, el año, quiero seguir mirándote como hoy: como si fueras
+                la cosa más bonita que me ha pasado. Porque lo eres.
+            </p>
+            <div class="final-heart reveal">❤</div>
+        </div>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
